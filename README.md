@@ -1,6 +1,6 @@
-# menjalankan
+# cara jalaninnya
 npm run dev
-di folder yang di inikan
+- di folder yang di inikan
 
 # React + TypeScript + Vite
 
