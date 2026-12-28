@@ -1,0 +1,1 @@
+{"root":["./src/app.tsx","./src/main.tsx","./src/components/batch30panel.tsx","./src/components/parkingcanvas2d.tsx","./src/components/timelinechart.tsx","./src/simulation/engine.ts","./src/simulation/layout.ts","./src/simulation/rng.ts","./src/simulation/types.ts"],"version":"5.9.3"}
